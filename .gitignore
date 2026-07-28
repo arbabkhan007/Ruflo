@@ -117,3 +117,6 @@ claude-flow
 claude-flow.bat
 claude-flow.ps1
 hive-mind-prompt-*.txt
+
+# 2026 Life Planner generated bundles (rebuild with: node life-planner-2026/build.mjs)
+life-planner-2026/export/
